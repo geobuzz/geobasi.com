@@ -1,5 +1,54 @@
 [
   {
+    "timestamp": "2026-12-05T11:40:04.615322+00:00",
+    "source": "pipeline",
+    "status": "PARTIAL",
+    "records_processed": 162,
+    "message": "Pipeline completata con successo parziale (una o più fonti in stato PARTIAL)",
+    "details": {
+      "substack": "SUCCESS",
+      "linkedin_api": "SKIPPED",
+      "instagram": "PARTIAL",
+      "anobii": "SUCCESS",
+      "site_builder": "SUCCESS"
+    }
+  },
+  {
+    "timestamp": "2026-12-05T11:40:04.614826+00:00",
+    "source": "site_builder",
+    "status": "SUCCESS",
+    "records_processed": 1,
+    "message": "Homepage index.html, biblioteca.html, libri/index.html e CV compilati con successo"
+  },
+  {
+    "timestamp": "2026-12-05T11:40:04.606905+00:00",
+    "source": "anobii",
+    "status": "SUCCESS",
+    "records_processed": 141,
+    "message": "Catalogo biblioteca sincronizzato in tempo reale da Anobii API v6"
+  },
+  {
+    "timestamp": "2026-12-05T11:39:55.842922+00:00",
+    "source": "instagram",
+    "status": "PARTIAL",
+    "records_processed": 8,
+    "message": "Scansione fallita (Redirected to login page. Use --login or --load-cookies.). Mantenuto catalogo precedente di 30 post. Mantenuti i post precedenti e catalogo locale invariato"
+  },
+  {
+    "timestamp": "2026-12-05T11:39:53.676135+00:00",
+    "source": "linkedin_api",
+    "status": "SKIPPED",
+    "records_processed": 0,
+    "message": "Token non configurato. Importazione assistita gestita tramite scripts/import_linkedin.py"
+  },
+  {
+    "timestamp": "2026-12-05T11:39:53.675293+00:00",
+    "source": "substack",
+    "status": "SUCCESS",
+    "records_processed": 12,
+    "message": "Estratti e compilati 12 articoli con pagine interne da geobuzz.substack.com"
+  },
+  {
     "timestamp": "2026-12-04T04:01:41.129086+00:00",
     "source": "pipeline",
     "status": "PARTIAL",
@@ -358,55 +407,6 @@
   },
   {
     "timestamp": "2026-11-26T12:05:13.828887+00:00",
-    "source": "site_builder",
-    "status": "SUCCESS",
-    "records_processed": 1,
-    "message": "Homepage index.html, biblioteca.html, libri/index.html e CV compilati con successo"
-  },
-  {
-    "timestamp": "2026-11-26T12:05:13.818610+00:00",
-    "source": "anobii",
-    "status": "SUCCESS",
-    "records_processed": 141,
-    "message": "Catalogo biblioteca sincronizzato in tempo reale da Anobii API v6"
-  },
-  {
-    "timestamp": "2026-11-26T12:05:02.531933+00:00",
-    "source": "instagram",
-    "status": "PARTIAL",
-    "records_processed": 8,
-    "message": "Scansione fallita (Redirected to login page. Use --login or --load-cookies.). Mantenuto catalogo precedente di 30 post. Mantenuti i post precedenti e catalogo locale invariato"
-  },
-  {
-    "timestamp": "2026-11-26T12:05:01.877501+00:00",
-    "source": "linkedin_api",
-    "status": "SKIPPED",
-    "records_processed": 0,
-    "message": "Token non configurato. Importazione assistita gestita tramite scripts/import_linkedin.py"
-  },
-  {
-    "timestamp": "2026-11-26T12:05:01.876707+00:00",
-    "source": "substack",
-    "status": "SUCCESS",
-    "records_processed": 12,
-    "message": "Estratti e compilati 12 articoli con pagine interne da geobuzz.substack.com"
-  },
-  {
-    "timestamp": "2026-11-25T12:22:39.946656+00:00",
-    "source": "pipeline",
-    "status": "PARTIAL",
-    "records_processed": 162,
-    "message": "Pipeline completata con successo parziale (una o più fonti in stato PARTIAL)",
-    "details": {
-      "substack": "SUCCESS",
-      "linkedin_api": "SKIPPED",
-      "instagram": "PARTIAL",
-      "anobii": "SUCCESS",
-      "site_builder": "SUCCESS"
-    }
-  },
-  {
-    "timestamp": "2026-11-25T12:22:39.946180+00:00",
     "source": "site_builder",
     "status": "SUCCESS",
     "records_processed": 1,

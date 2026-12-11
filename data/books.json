@@ -1314,8 +1314,8 @@
     "anobii_url": "https://www.anobii.com/it/books/l-ultima-avventura-del-pirata-long-john-silver/9788870915211/01466d7b89fd287efa"
   },
   {
-    "title": "La Divina Commedia",
-    "subtitle": "Inferno",
+    "title": "La Divina Commedia : Inferno",
+    "subtitle": "",
     "author": "Dante Alighieri",
     "isbn": "9788804546542",
     "status": "in_corso",
@@ -1324,12 +1324,12 @@
     "end_date": null,
     "rating": 0.0,
     "review": "",
-    "publisher": "Mondadori",
+    "publisher": "Mondadori (Nuovi Oscar Classici)",
     "publish_date": "2005-03-01",
     "pages": 1179,
     "format": "Paperback",
     "cover": "assets/img/covers/9788804546542.jpg",
-    "anobii_url": "https://www.anobii.com/it/books/la-divina-commedia/9788804546542/012f97bc732abe0e5c"
+    "anobii_url": "https://www.anobii.com/it/books/la-divina-commedia-inferno/9788804546542/012f97bc732abe0e5c"
   },
   {
     "title": "La caduta di Gondolin",
